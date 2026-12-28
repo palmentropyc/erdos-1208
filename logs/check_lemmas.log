@@ -1,0 +1,17 @@
+point sets tested: 84
+  2 X3 <= E                                               84
+  8 X4 <= n E                                             84
+  E > n^3/(8 t^3)                                         72
+  X3 = sum C(s,2)                                         84
+  centre orthogonal                                       12867
+  deletion inequality                                     72
+  dyadic class exists                                     1970
+  flat of centres                                         6984
+  large s carry half of E                                 1970
+  multiplicity of a sphere/hyperplane                     84
+  number of dyadic classes                                1970
+  one hyperplane, one point set                           9139
+  s points of a sphere are affinely independent           6984
+  spheres through s points <= equidistant centres         34563
+  sum of s is n(n-1)                                      84
+OK check_lemmas
